@@ -1,0 +1,27 @@
+
+body {
+  background-color: #23c018;
+  color: #000000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+header h1 {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+main {
+  background-color: #2ad384;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 0;
+}
